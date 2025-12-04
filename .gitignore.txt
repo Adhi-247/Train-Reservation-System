@@ -1,0 +1,8 @@
+/target/
+/*.class
+*.log
+*.db
+*.zip
+*.war
+*.iml
+.DS_Store

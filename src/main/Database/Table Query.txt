@@ -1,0 +1,47 @@
+CREATE TABLE `bookings` (
+  `booking_id` int NOT NULL AUTO_INCREMENT,
+  `passenger_email` varchar(100) DEFAULT NULL,
+  `schedule_id` int DEFAULT NULL,
+  `seat_number` int DEFAULT NULL,
+  `booking_date` date DEFAULT NULL,
+  PRIMARY KEY (`booking_id`),
+  KEY `schedule_id` (`schedule_id`),
+  CONSTRAINT `bookings_ibfk_1` FOREIGN KEY (`schedule_id`) REFERENCES `train_schedule` (`schedule_id`)
+)
+
+
+
+CREATE TABLE `passengers` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `name` varchar(100) DEFAULT NULL,
+  `email` varchar(100) DEFAULT NULL,
+  `password` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `email` (`email`)
+)
+
+
+CREATE TABLE `train_info` (
+  `train_id` varchar(10) NOT NULL,
+  `name` varchar(100) DEFAULT NULL,
+  `type` varchar(50) DEFAULT NULL,
+  `capacity` int DEFAULT NULL,
+  `amenities` text,
+  `maintenance_status` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`train_id`)
+)
+
+
+CREATE TABLE `train_schedule` (
+  `schedule_id` int NOT NULL AUTO_INCREMENT,
+  `train_id` varchar(10) DEFAULT NULL,
+  `route_from` varchar(100) DEFAULT NULL,
+  `route_to` varchar(100) DEFAULT NULL,
+  `departure_time` time DEFAULT NULL,
+  `arrival_time` time DEFAULT NULL,
+  `frequency` varchar(100) DEFAULT NULL,
+  `available_seats` int DEFAULT NULL,
+  PRIMARY KEY (`schedule_id`),
+  KEY `train_id` (`train_id`),
+  CONSTRAINT `train_schedule_ibfk_1` FOREIGN KEY (`train_id`) REFERENCES `train_info` (`train_id`) ON DELETE CASCADE
+)

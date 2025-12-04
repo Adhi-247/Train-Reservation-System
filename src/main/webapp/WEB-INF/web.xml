@@ -1,0 +1,243 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+    <servlet>
+        <servlet-name>AddUserServlet</servlet-name>
+        <servlet-class>src.User_management.servlet.AddUserServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddUserServlet</servlet-name>
+        <url-pattern>/AddUserServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+   <servlet>
+    <servlet-name>AddTrainServlet</servlet-name>
+    <servlet-class>src.Train_management.servlet.AddTrainServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AddTrainServlet</servlet-name>
+    <url-pattern>/AddTrainServlet</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>ViewTrainServlet</servlet-name>
+    <servlet-class>src.Train_management.servlet.ViewTrainServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ViewTrainServlet</servlet-name>
+    <url-pattern>/ViewTrainServlet</url-pattern>
+</servlet-mapping>
+
+	<servlet>
+    <servlet-name>EditTrainInfoServlet</servlet-name>
+    <servlet-class>src.Train_management.servlet.EditTrainInfoServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>EditTrainInfoServlet</servlet-name>
+    <url-pattern>/EditTrainInfoServlet</url-pattern>
+</servlet-mapping>
+
+
+	<servlet>
+    <servlet-name>DeleteTrainServlet</servlet-name>
+    <servlet-class>src.Train_management.servlet.DeleteTrainServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>DeleteTrainServlet</servlet-name>
+    <url-pattern>/DeleteTrainServlet</url-pattern>
+	</servlet-mapping>
+   
+   <servlet>
+    <servlet-name>AddTrainInfoServlet</servlet-name>
+    <servlet-class>src.Train_management.servlet.AddTrainInfoServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+    <servlet-name>AddTrainInfoServlet</servlet-name>
+    <url-pattern>/AddTrainInfoServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    <servlet-name>AddScheduleServlet</servlet-name>
+    <servlet-class>src.Schedule_management.servlet.AddScheduleServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AddScheduleServlet</servlet-name>
+    <url-pattern>/AddScheduleServlet</url-pattern>
+</servlet-mapping>
+
+	<servlet>
+    <servlet-name>EditScheduleServlet</servlet-name>
+    <servlet-class>src.Schedule_management.servlet.EditScheduleServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>EditScheduleServlet</servlet-name>
+    <url-pattern>/EditScheduleServlet</url-pattern>
+</servlet-mapping>
+	
+	
+	<servlet>
+    <servlet-name>DeleteScheduleServlet</servlet-name>
+    <servlet-class>src.Schedule_management.servlet.DeleteScheduleServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteScheduleServlet</servlet-name>
+    <url-pattern>/DeleteScheduleServlet</url-pattern>
+</servlet-mapping>
+    
+    
+    <servlet>
+        <servlet-name>SelectSeatServlet</servlet-name>
+        <servlet-class>src.Booking.servlet.SelectSeatServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SelectSeatServlet</servlet-name>
+        <url-pattern>/SelectSeatServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ConfirmBookingServlet</servlet-name>
+        <servlet-class>src.Booking.servlet.ConfirmBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ConfirmBookingServlet</servlet-name>
+        <url-pattern>/ConfirmBookingServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+    <servlet>
+    <servlet-name>CancelBookingServlet</servlet-name>
+    <servlet-class>src.Booking.servlet.CancelBookingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>CancelBookingServlet</servlet-name>
+    <url-pattern>/CancelBookingServlet</url-pattern>
+</servlet-mapping>
+    
+    <servlet>
+    <servlet-name>SearchScheduleServlet</servlet-name>
+    <servlet-class>src.Schedule_management.servlet.SearchScheduleServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>SearchScheduleServlet</servlet-name>
+    <url-pattern>/SearchScheduleServlet</url-pattern>
+</servlet-mapping>
+     
+    
+    <servlet>
+    <servlet-name>BookingConfirmationServlet</servlet-name>
+    <servlet-class>com.example.booking.BookingConfirmationServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>BookingConfirmationServlet</servlet-name>
+    <url-pattern>/BookingConfirmationServlet</url-pattern>
+</servlet-mapping>
+
+ <servlet>
+        <servlet-name>BookingServlet</servlet-name>
+        <servlet-class>src.Booking.servlet.BookingServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>BookingServlet</servlet-name>
+        <url-pattern>/booking</url-pattern>
+    </servlet-mapping>
+    
+    
+    
+    <servlet>
+        <servlet-name>BookTicketServlet</servlet-name>
+        <servlet-class>src.Booking.servlet.BookTicketServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BookTicketServlet</servlet-name>
+        <url-pattern>/BookTicketServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+    
+    <servlet>
+        <servlet-name>ShowAvailableSeatsServlet</servlet-name>
+        <servlet-class>src.Booking.servlet.ShowAvailableSeatsServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ShowAvailableSeatsServlet</servlet-name>
+        <url-pattern>/showAvailableSeats</url-pattern>
+    </servlet-mapping>
+  
+  <servlet>
+    <servlet-name>UpdateBookingServlet</servlet-name>
+    <servlet-class>src.Booking.servlet.UpdateBookingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>UpdateBookingServlet</servlet-name>
+    <url-pattern>/UpdateBookingServlet</url-pattern>
+</servlet-mapping>
+
+
+
+
+<!-- Define the servlet -->
+   <servlet>
+    <servlet-name>AdminBookingServlet</servlet-name>
+    <servlet-class>src.Booking.servlet.AdminBookingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminBookingServlet</servlet-name>
+    <url-pattern>/AdminBookingServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>AdminCancelBookingServlet</servlet-name>
+    <servlet-class>src.Booking.servlet.AdminCancelBookingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminCancelBookingServlet</servlet-name>
+    <url-pattern>/AdminCancelBookingServlet</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>AdminEditBookingServlet</servlet-name>
+    <servlet-class>src.Booking.servlet.AdminEditBookingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminEditBookingServlet</servlet-name>
+    <url-pattern>/AdminEditBookingServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>AdminUpdateBookingServlet</servlet-name>
+    <servlet-class>src.Booking.servlet.AdminUpdateBookingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminUpdateBookingServlet</servlet-name>
+    <url-pattern>/AdminUpdateBookingServlet</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>DeleteTrainInfoServlet</servlet-name>
+    <servlet-class>src.Train_management.servlet.DeleteTrainInfoServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteTrainInfoServlet</servlet-name>
+    <url-pattern>/DeleteTrainInfoServlet</url-pattern>
+</servlet-mapping>
+
+</web-app>
